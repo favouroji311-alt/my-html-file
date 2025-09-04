@@ -1,0 +1,21 @@
+footer{text-align: center;
+    background-color:navy;
+    color:white
+
+}
+body{
+    background-color:aqua
+    
+}
+p{
+    font-size:22px;
+    font-family:'Times New Roman', Times, serif;
+    text-align:justify;
+    
+}
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+h3{
+    font-size:25px;
+}
